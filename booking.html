@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Book your tour with TourCircle.in - Easy online booking for domestic and international packages">
+<meta name="keywords" content="tour booking, book travel package, holiday booking, TourCircle booking">
+<meta name="author" content="TourCircle.in">
+<title>Book Your Tour - TourCircle.in | Online Booking</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<nav class="navbar" id="navbar">
+<div class="container">
+<div class="nav-wrapper">
+<div class="logo">
+<a href="index.html">TourCircle.in</a>
+</div>
+<div class="hamburger" id="hamburger">
+<span></span>
+<span></span>
+<span></span>
+</div>
+<ul class="nav-menu" id="navMenu">
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="packages.html">Packages</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="booking.html" class="btn-book-nav active">Book Now</a></li>
+</ul>
+</div>
+</div>
+</nav>
+
+<section class="page-hero">
+<div class="page-hero-overlay"></div>
+<div class="page-hero-content">
+<h1>Book Your Dream Vacation</h1>
+<p>Fill out the form and our team will contact you shortly</p>
+</div>
+</section>
+
+<section class="booking-section">
+<div class="container">
+<div class="booking-wrapper">
+<div class="booking-form-container">
+<div class="booking-form-header">
+<h2>Tour Booking Form</h2>
+<p>Please provide your details and travel requirements. Our team will get back to you within 24 hours with the best options.</p>
+</div>
+<form class="booking-form" id="bookingForm" action="booking-process.php" method="POST">
+<div class="form-row">
+<div class="form-group">
+<label for="firstName">First Name *</label>
+<input type="text" id="firstName" name="firstName" required placeholder="Enter first name">
+</div>
+<div class="form-group">
+<label for="lastName">Last Name *</label>
+<input type="text" id="lastName" name="lastName" required placeholder="Enter last name">
+</div>
+</div>
+
+<div class="form-row">
+<div class="form-group">
+<label for="mobile">Mobile Number *</label>
+<input type="tel" id="mobile" name="mobile" required placeholder="Enter 10-digit mobile number" pattern="[0-9]{10}">
+</div>
+<div class="form-group">
+<label for="email">Email Address *</label>
+<input type="email" id="email" name="email" required placeholder="your@email.com">
+</div>
+</div>
+
+<div class="form-group">
+<label for="travelType">Travel Type *</label>
+<select id="travelType" name="travelType" required>
+<option value="">Select Travel Type</option>
+<option value="domestic">Domestic Tour</option>
+<option value="international">International Tour</option>
+<option value="honeymoon">Honeymoon Package</option>
+<option value="family">Family Vacation</option>
+<option value="group">Group Tour</option>
+<option value="corporate">Corporate / MICE</option>
+<option value="adventure">Adventure Tour</option>
+<option value="pilgrimage">Pilgrimage Tour</option>
+<option value="custom">Custom Package</option>
+</select>
+</div>
+
+<div class="form-group">
+<label for="destination">Preferred Destination</label>
+<input type="text" id="destination" name="destination" placeholder="E.g., Goa, Dubai, Kerala">
+</div>
+
+<div class="form-row">
+<div class="form-group">
+<label for="travelDate">Travel Date</label>
+<input type="date" id="travelDate" name="travelDate">
+</div>
+<div class="form-group">
+<label for="duration">Duration (Days)</label>
+<input type="number" id="duration" name="duration" min="1" max="30" placeholder="Number of days">
+</div>
+</div>
+
+<div class="form-row">
+<div class="form-group">
+<label for="adults">Number of Adults</label>
+<input type="number" id="adults" name="adults" min="1" max="20" value="2" placeholder="Adults">
+</div>
+<div class="form-group">
+<label for="children">Number of Children</label>
+<input type="number" id="children" name="children" min="0" max="10" value="0" placeholder="Children">
+</div>
+</div>
+
+<div class="form-group">
+<label for="budget">Budget Range</label>
+<select id="budget" name="budget">
+<option value="">Select Budget Range</option>
+<option value="under-10k">Under ₹10,000</option>
+<option value="10k-25k">₹10,000 - ₹25,000</option>
+<option value="25k-50k">₹25,000 - ₹50,000</option>
+<option value="50k-1lakh">₹50,000 - ₹1,00,000</option>
+<option value="above-1lakh">Above ₹1,00,000</option>
+</select>
+</div>
+
+<div class="form-group">
+<label for="message">Special Requirements / Message *</label>
+<textarea id="message" name="message" rows="5" required placeholder="Tell us about your travel preferences, special requirements, or any questions you have..."></textarea>
+</div>
+
+<div class="form-group checkbox-group">
+<label class="checkbox-label">
+<input type="checkbox" name="terms" required>
+<span>I agree to the terms and conditions and privacy policy</span>
+</label>
+</div>
+
+<div class="form-group checkbox-group">
+<label class="checkbox-label">
+<input type="checkbox" name="whatsapp">
+<span>Send me updates on WhatsApp</span>
+</label>
+</div>
+
+<button type="submit" class="btn btn-primary btn-full">Submit Booking Request</button>
+
+<p class="form-note">* By submitting this form, you agree to receive communication from TourCircle.in regarding your booking inquiry.</p>
+</form>
+</div>
+
+<div class="booking-sidebar">
+<div class="booking-info-card">
+<h3>Why Book With Us?</h3>
+<ul class="booking-benefits">
+<li>
+<span class="benefit-icon">✓</span>
+<div>
+<strong>Best Price Guarantee</strong>
+<p>Competitive pricing with no hidden charges</p>
+</div>
+</li>
+<li>
+<span class="benefit-icon">✓</span>
+<div>
+<strong>Instant Confirmation</strong>
+<p>Quick response within 24 hours</p>
+</div>
+</li>
+<li>
+<span class="benefit-icon">✓</span>
+<div>
+<strong>Expert Guidance</strong>
+<p>Personalized itinerary planning</p>
+</div>
+</li>
+<li>
+<span class="benefit-icon">✓</span>
+<div>
+<strong>24/7 Support</strong>
+<p>Round-the-clock customer assistance</p>
+</div>
+</li>
+<li>
+<span class="benefit-icon">✓</span>
+<div>
+<strong>Secure Booking</strong>
+<p>Safe and secure payment options</p>
+</div>
+</li>
+</ul>
+</div>
+
+<div class="booking-contact-card">
+<h3>Need Immediate Assistance?</h3>
+<div class="quick-contact">
+<div class="quick-contact-item">
+<div class="quick-icon">📞</div>
+<div>
+<strong>Call Us</strong>
+<p><a href="tel:9893070977">989-307-0977</a></p>
+</div>
+</div>
+<div class="quick-contact-item">
+<div class="quick-icon">💬</div>
+<div>
+<strong>WhatsApp</strong>
+<p><a href="https://wa.me/919893070977" target="_blank">Chat Now</a></p>
+</div>
+</div>
+<div class="quick-contact-item">
+<div class="quick-icon">✉️</div>
+<div>
+<strong>Email</strong>
+<p><a href="mailto:operations@tourcircle.in">operations@tourcircle.in</a></p>
+</div>
+</div>
+</div>
+<p class="contact-hours">Mon - Sat: 9:00 AM - 8:00 PM</p>
+</div>
+
+<div class="booking-trust-card">
+<h3>Trusted by 500+ Travelers</h3>
+<div class="trust-stats">
+<div class="trust-stat">
+<div class="trust-number">500+</div>
+<div class="trust-label">Happy Clients</div>
+</div>
+<div class="trust-stat">
+<div class="trust-number">1000+</div>
+<div class="trust-label">Tours Completed</div>
+</div>
+<div class="trust-stat">
+<div class="trust-number">50+</div>
+<div class="trust-label">Destinations</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="booking-process-section">
+<div class="container">
+<div class="section-header">
+<h2>How It Works</h2>
+<p>Simple 4-step booking process</p>
+</div>
+<div class="booking-steps">
+<div class="booking-step">
+<div class="step-icon">1</div>
+<h3>Fill the Form</h3>
+<p>Submit your travel requirements and preferences</p>
+</div>
+<div class="booking-step">
+<div class="step-icon">2</div>
+<h3>Get Quote</h3>
+<p>Receive customized package within 24 hours</p>
+</div>
+<div class="booking-step">
+<div class="step-icon">3</div>
+<h3>Confirm Booking</h3>
+<p>Review and finalize your travel plans</p>
+</div>
+<div class="booking-step">
+<div class="step-icon">4</div>
+<h3>Enjoy Journey</h3>
+<p>Travel with confidence and support</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="testimonials-section">
+<div class="container">
+<div class="section-header">
+<h2>What Our Clients Say</h2>
+<p>Reviews from satisfied travelers</p>
+</div>
+<div class="testimonials-slider" id="testimonialsSlider">
+<div class="testimonial-card">
+<div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+<p class="testimonial-text">"Excellent service! Booked our Rajasthan trip through TourCircle and everything was perfectly organized. Highly recommend!"</p>
+<div class="testimonial-author">
+<strong>Rahul Sharma</strong>
+<span>Indore</span>
+</div>
+</div>
+<div class="testimonial-card">
+<div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+<p class="testimonial-text">"Professional and reliable. The Dubai package was amazing and within our budget. Thank you TourCircle team!"</p>
+<div class="testimonial-author">
+<strong>Priya Patel</strong>
+<span>Mumbai</span>
+</div>
+</div>
+<div class="testimonial-card">
+<div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+<p class="testimonial-text">"Best travel agency in Indore! Our Kerala honeymoon was absolutely perfect. Great planning and support throughout."</p>
+<div class="testimonial-author">
+<strong>Amit & Neha</strong>
+<span>Indore</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<footer class="footer">
+<div class="container">
+<div class="footer-content">
+<div class="footer-col">
+<h3>TourCircle.in</h3>
+<p>Your trusted travel partner for domestic and international tours, hotel bookings, and complete travel solutions.</p>
+</div>
+<div class="footer-col">
+<h4>Quick Links</h4>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About Us</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="packages.html">Packages</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h4>Services</h4>
+<ul>
+<li><a href="services.html">Domestic Packages</a></li>
+<li><a href="services.html">International Packages</a></li>
+<li><a href="services.html">Hotel Bookings</a></li>
+<li><a href="services.html">Air Tickets</a></li>
+<li><a href="services.html">MICE / Group Tours</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h4>Contact Info</h4>
+<p><strong>Vimlesh Banger</strong></p>
+<p>📞 <a href="tel:9893070977">989-307-0977</a></p>
+<p>✉️ <a href="mailto:operations@tourcircle.in">operations@tourcircle.in</a></p>
+<p>📍 108 New Dewas Road, Vallabh Nagar, Indore</p>
+</div>
+</div>
+<div class="footer-bottom">
+<p>&copy; 2024 TourCircle.in. All Rights Reserved.</p>
+</div>
+</div>
+</footer>
+
+<a href="https://wa.me/919893070977?text=Hello%20TourCircle%20I%20want%20to%20book%20a%20tour" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+<svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+<path d="M16 0c-8.837 0-16 7.163-16 16 0 2.825 0.737 5.607 2.137 8.048l-2.137 7.952 8.135-2.135c2.369 1.228 5.028 1.908 7.865 1.908 8.837 0 16-7.163 16-16s-7.163-16-16-16zM16 29.333c-2.547 0-5.043-0.713-7.235-2.057l-0.515-0.302-5.328 1.397 1.423-5.289-0.335-0.547c-1.482-2.417-2.343-5.197-2.343-8.202 0-7.364 5.97-13.333 13.333-13.333s13.333 5.97 13.333 13.333c0 7.364-5.97 13.333-13.333 13.333z"/>
+<path d="M23.189 19.447c-0.325-0.163-1.933-0.953-2.233-1.063s-0.517-0.163-0.735 0.163c-0.218 0.325-0.845 1.063-1.037 1.282s-0.381 0.244-0.707 0.081c-0.325-0.163-1.373-0.506-2.615-1.613-0.967-0.862-1.62-1.927-1.81-2.253s-0.020-0.502 0.143-0.664c0.147-0.146 0.325-0.381 0.488-0.572s0.218-0.325 0.325-0.544c0.108-0.218 0.054-0.408-0.027-0.572s-0.735-1.771-1.008-2.426c-0.267-0.639-0.538-0.552-0.735-0.562-0.19-0.010-0.408-0.012-0.626-0.012s-0.572 0.081-0.871 0.408c-0.299 0.325-1.141 1.116-1.141 2.721s1.168 3.155 1.33 3.374c0.163 0.218 2.296 3.504 5.563 4.915 0.777 0.336 1.384 0.537 1.857 0.687 0.782 0.248 1.493 0.213 2.056 0.129 0.627-0.094 1.933-0.79 2.205-1.553s0.272-1.418 0.19-1.553c-0.081-0.135-0.299-0.218-0.626-0.381z"/>
+</svg>
+</a>
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>
